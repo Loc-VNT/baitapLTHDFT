@@ -1,4 +1,4 @@
-package baitap;
+package baitap.bai1_5;
 
 import java.util.Scanner;
 
@@ -31,7 +31,7 @@ public class Employee {
         Employee nv1 = new Employee("Nguyen Van A", "079123456789"); // dùng constructor
         nv1.xuat();
 
-        System.out.println("---");
+        System.out.println("");
 
         Employee nv2 = new Employee("", ""); // tạo rỗng rồi nhập sau
         nv2.nhap();

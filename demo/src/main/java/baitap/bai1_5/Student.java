@@ -1,4 +1,4 @@
-package baitap;
+package baitap.bai1_5;
 
 import java.util.Scanner;
 

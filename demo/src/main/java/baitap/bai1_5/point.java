@@ -1,4 +1,4 @@
-package baitap;
+package baitap.bai1_5;
 
 public class point {
     double x; // tung độ
