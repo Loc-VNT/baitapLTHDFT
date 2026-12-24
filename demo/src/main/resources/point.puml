@@ -1,0 +1,13 @@
+@startuml
+
+class point{
+    -x: double
+    -y: double
+    +point(x: 0,y: 0)
+    +point(x: double,y: double)
+    +khoigan(): double
+    +dichuyen(): double
+    +hienthi(): void
+}
+hienthi <---- point
+@enduml

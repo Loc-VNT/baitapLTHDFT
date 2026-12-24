@@ -1,0 +1,17 @@
+@startuml
+
+class hcn{
+    -chieudai: double
+    -chieurong: double
+    +hcn()
+    +hcn(chieudai: double, chieurong: double)
+    +tinhchuvi(): double
+    +tinhdientich(): double
+}
+class hinh{
+    hinh()
+}
+
+hinh <|---- hcn
+
+@enduml
